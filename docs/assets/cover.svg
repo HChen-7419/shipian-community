@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 448" width="1400" height="448" role="img" aria-labelledby="title desc">
+  <title id="title">拾片 · 社区版</title>
+  <desc id="desc">原生 macOS 视频下载器。浅灰蓝色背景右侧是一幅播放取景框线稿。</desc>
+  <style>
+    :root { color-scheme: light dark; }
+    .plate { fill: #f2f2f7; }
+    .rule, .grid { stroke: #cbd5e1; }
+    .surface { fill: #ffffff; fill-opacity: .82; stroke: #d7e0ec; }
+    .ink { fill: #1c1c1e; }
+    .muted { fill: #505d6d; }
+    .accent { fill: #005fc7; }
+    .trace { stroke: #005fc7; }
+    .glass { fill: #007aff; fill-opacity: .10; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    @media (prefers-color-scheme: dark) {
+      .plate { fill: #1c1c1e; }
+      .rule, .grid { stroke: #454b54; }
+      .surface { fill: #2c2c2e; stroke: #454b54; }
+      .ink { fill: #f5f5f7; }
+      .muted { fill: #b0bac8; }
+      .accent { fill: #409cff; }
+      .trace { stroke: #409cff; }
+      .glass { fill: #409cff; fill-opacity: .16; }
+    }
+  </style>
+  <rect class="plate" x="1" y="1" width="1398" height="446" rx="28"/>
+  <path class="rule" d="M72 88H1328 M72 358H1328" fill="none"/>
+  <text class="mono ink" x="72" y="63" font-size="21" font-weight="700">SHIPIAN</text>
+  <circle class="accent" cx="179" cy="57" r="4"/>
+  <text class="mono muted" x="1328" y="63" text-anchor="end" font-size="18">COMMUNITY EDITION</text>
+  <text class="sans accent" x="72" y="143" font-size="24" font-weight="600">原生 macOS 视频下载器</text>
+  <text class="sans ink" x="67" y="242" font-size="84" font-weight="750">拾片 · 社区版</text>
+  <text class="sans muted" x="72" y="305" font-size="27">视频链接和片单，一个本地下载队列。</text>
+  <g transform="translate(904 133)">
+    <rect class="glass" x="0" y="9" width="424" height="168" rx="18"/>
+    <path class="grid" d="M0 93H424 M212 0V186 M33 0V186 M391 0V186" fill="none"/>
+    <rect class="surface" x="92" y="19" width="240" height="148" rx="18"/>
+    <path class="trace" d="M115 63V43h20 M289 43h20v20 M115 123v20h20 M289 143h20v-20"
+          fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="trace" d="m203 74 28 19-28 19z" fill="none" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle class="accent" cx="33" cy="93" r="4"/>
+    <circle class="accent" cx="391" cy="93" r="4"/>
+  </g>
+  <text class="mono muted" x="72" y="402" font-size="18">SWIFTUI / APPKIT</text>
+  <text class="mono muted" x="1328" y="402" text-anchor="end" font-size="18">BUILT FOR MAC</text>
+</svg>
