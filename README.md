@@ -13,17 +13,22 @@
 
 ## 快速开始
 
-1. 准备 macOS 14 或更新版本，以及可用的 Swift 编译器、`/usr/bin/python3`、`yt-dlp` 和 `ffmpeg`。应用会在 `/opt/homebrew/bin`、`/usr/local/bin` 和系统目录查找下载工具；构建脚本不会安装依赖。
-2. 在仓库目录构建并打开应用：
+运行需要 macOS 14 或更新版本，以及可用的 `/usr/bin/python3`、`yt-dlp` 和 `ffmpeg`。安装包不内置这些工具；应用会在 `/opt/homebrew/bin`、`/usr/local/bin` 和系统目录查找下载工具。
 
-   ```sh
-   /usr/bin/python3 scripts/build_macos.py
-   open "dist/拾片社区版.app"
-   ```
+### 下载安装包
 
-3. 粘贴链接并解析，再选择可用格式开始下载。也可以从「导入文件」选择 TXT、CSV 或 Markdown；每份片单创建一个独立批次，去重后自动排队下载。
+在 [v0.1.0 发布页](https://github.com/HChen-7419/shipian-community/releases/tag/v0.1.0) 下载 Apple 芯片版 `.dmg`，打开后将「拾片社区版」拖到「应用程序」。此安装包仅使用本地 ad hoc 签名，未经 Apple 公证，macOS 可能拦截；遇到这种情况，建议从源码构建。Intel Mac 请使用源码构建方式。
 
-本版从源码在本机编译，不提供预编译安装包。
+### 从源码构建
+
+准备可用的 Swift 编译器，在仓库目录运行：
+
+```sh
+/usr/bin/python3 scripts/build_macos.py
+open "dist/拾片社区版.app"
+```
+
+打开应用后，粘贴链接并解析，再选择可用格式开始下载。也可以从「导入文件」选择 TXT、CSV 或 Markdown；每份片单创建一个独立批次，去重后自动排队下载。
 
 ![拾片社区版的批次列表、下载速度和进度](docs/assets/workspace.png)
 
